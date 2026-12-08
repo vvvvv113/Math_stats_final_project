@@ -88,4 +88,4 @@ The textbook is not included in this repository because of copyright. Page numbe
 
 ## Known issue
 
-When the Task 3 notebook is rerun, it writes its CSV and PNG files next to the notebook instead of into `task3/table/` and `task3/figure/`. Its main seed for RANDU is even (1234). An even seed shortens RANDU's period to 2²⁸; the conclusions are unaffected.
+When the Task 3 notebook is rerun locally, it writes its CSV and PNG files next to the notebook instead of into `task3/table/` and `task3/figure/`; move them there. Task 3 uses odd seeds (1235 and 2027) because RANDU reaches its full period 2²⁹ only from an odd seed.
