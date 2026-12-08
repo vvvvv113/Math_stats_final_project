@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Randomness can be refuted, never proved</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<main class="deck">
+
+  <p class="deck-note">Project deck · 960 × 540 px (Google Slides 16:9) · Arial · Print → Save as PDF exports one slide per page (turn on "Background graphics"). Task 2 is filled in; Tasks 1, 3 and 4 have reserved pages with titles only.</p>
+
+  <!-- ===================================================== OPENING -->
+
+  <!-- 1 Cover: title block on a light panel at the left, the signature figure on white at the right -->
+  <section class="slide layout-cover">
+    <figure class="cover-figure fig">
+      <img src="../task2/figure/task2_slide_planes.png" alt="RANDU triples viewed edge-on: 15 parallel planes">
+      <p class="caption">RANDU: every three consecutive values lie on one of 15 planes (Task 2).</p>
+    </figure>
+    <div class="body">
+      <h1 class="cover-title">Randomness can be refuted, never proved</h1>
+      <div class="cover-sub">
+        <p>Random number generators and statistical tests, following Knuth, <i>The Art of Computer Programming</i>, Vol. 2, Chapter 3</p>
+      </div>
+      <div class="cover-meta">
+        <p class="who">Ashlynn Liao, Yiduo Lu, Yuqin Fu,<br>Hanna Zhang, Jiayi Hao</p>
+        <p class="where">Math Stats final project · December 2026</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- 2 Research question: the question leads; benchmark and approach side by side below -->
+  <section class="slide">
+    <h2 class="title">Research question</h2>
+    <div class="body">
+      <div class="c1-12 fill">
+        <p class="lead">If a generator passes every test we run, is its output random?</p>
+      </div>
+      <div class="c1-6" style="margin-top:56px">
+        <h3>Benchmark</h3>
+        <p>Under H<sub>0</sub> the values are independent and Uniform(0, 1). A test can reject one feature of this benchmark; passing a test does not establish it.</p>
+      </div>
+      <div class="c7-12" style="margin-top:56px">
+        <h3>Approach</h3>
+        <p>Four case studies. Each looks for a sequence that passes a test and still fails, or for a test that catches such a sequence.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- 3 Outline: one row per task -->
+  <section class="slide">
+    <h2 class="title">Outline</h2>
+    <div class="body">
+      <div class="toc">
+        <div class="n">1</div>
+        <div class="t">The middle-square method and Algorithm K<span class="note">A deterministic rule that fails in plain sight</span></div>
+        <div class="s">§3.1</div>
+
+        <div class="n">2</div>
+        <div class="t">RANDU and the spectral test<span class="note">A generator that looks fine and fails a structural test</span></div>
+        <div class="s">§3.2.1, §3.3.4</div>
+
+        <div class="n">3</div>
+        <div class="t">Statistical tests<span class="note">What a p-value can and cannot say about a generator</span></div>
+        <div class="s">§3.3.1, §3.3.2</div>
+
+        <div class="n">4</div>
+        <div class="t">AI as a generator<span class="note">Can a neural network produce good random numbers?</span></div>
+        <div class="s">beyond Knuth</div>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- ===================================================== TASK 1 (reserved) -->
+
+  <section class="slide layout-section">
+    <div class="body">
+      <div class="c1-5">
+        <p class="sec-no">Task 1</p>
+        <h2 class="sec-title">The middle-square method and Algorithm K</h2>
+        <div class="sec-meta">
+          <p>Presenter: Ashlynn Liao</p>
+          <p class="note">Knuth, TAOCP Vol. 2, §3.1</p>
+        </div>
+      </div>
+      <div class="c7-12">
+        <p class="sec-list-head">In this part</p>
+        <ol class="sec-list">
+          <li>Middle-square: every seed ends in a cycle</li>
+          <li>Steps before the cycle, and cycle lengths</li>
+          <li>Algorithm K converges to a fixed point</li>
+          <li>A complicated algorithm is not a random one</li>
+        </ol>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Middle-square: every seed ends in a cycle</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 1. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Steps before the cycle, and cycle lengths</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 1. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Algorithm K converges to a fixed point</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 1. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">A complicated algorithm is not a random one</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 1. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- ===================================================== TASK 2 -->
+
+  <section class="slide layout-section">
+    <div class="body">
+      <div class="c1-5">
+        <p class="sec-no">Task 2</p>
+        <h2 class="sec-title">RANDU and the spectral test</h2>
+        <div class="sec-meta">
+          <p>Presenter: Yiduo Lu</p>
+          <p class="note">Knuth, TAOCP Vol. 2, §3.2.1 and §3.3.4</p>
+        </div>
+      </div>
+      <div class="c7-12">
+        <p class="sec-list-head">In this part</p>
+        <ol class="sec-list">
+          <li>Theorem A and the period of RANDU</li>
+          <li>Where the 15 planes come from</li>
+          <li>Two views of the same triples</li>
+          <li>Projection onto the normal</li>
+          <li>Checking our Algorithm S</li>
+          <li>Comparison with Knuth's Table 1</li>
+          <li>Spectral test results for RANDU</li>
+          <li>Statistical tests versus the spectral test</li>
+        </ol>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Theorem on a light fill; evidence table; the consequence for RANDU with the turn in accent -->
+  <section class="slide">
+    <h2 class="title">Theorem A and the period of RANDU</h2>
+    <div class="body">
+      <div class="c1-12 fill">
+        <p><strong>Theorem A</strong> (Knuth, p. 17). For c ≠ 0, the sequence X<sub>n+1</sub> = (aX<sub>n</sub> + c) mod m has period m if and only if</p>
+        <p style="margin:0">(i) gcd(c, m) = 1, &nbsp; (ii) every prime dividing m divides a − 1, &nbsp; (iii) 4 | m implies 4 | a − 1.</p>
+      </div>
+      <table class="tbl c1-12 wide" style="margin:20px 0 22px">
+        <thead><tr><th>Exhaustive and sampled checks, both directions of the “if and only if”</th><th class="r">Cases</th><th class="r">Counterexamples</th></tr></thead>
+        <tbody>
+          <tr><td>Theorem A: every a and c, every m = 2, …, 256</td><td class="r">5,625,215</td><td class="r">0</td></tr>
+          <tr><td>Theorem A: nine moduli up to 2<sup>16</sup>, random (a, c)</td><td class="r">18,000</td><td class="r">0</td></tr>
+          <tr><td>Theorems B and C: c = 0, m = 2<sup>e</sup>, e = 4, …, 16</td><td class="r">65,528</td><td class="r">0</td></tr>
+        </tbody>
+      </table>
+      <p class="c1-12" style="margin:0">RANDU has c = 0 and a = 65539 ≡ 3 (mod 8), so its period is <span class="hl">2<sup>29</sup> = 536,870,912</span>, the maximum for m = 2<sup>31</sup>. A full period is necessary, <span class="acc">but not sufficient</span>.</p>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Derivation as aligned steps; the key relation in blue; the conclusion on a light fill -->
+  <section class="slide">
+    <h2 class="title">Where the 15 planes come from</h2>
+    <div class="body" style="grid-template-rows:auto 1fr">
+      <div class="c1-12 eqs">
+        <span class="f">a = 65539 = 2<sup>16</sup> + 3</span><span class="r">RANDU multiplier, modulus m = 2<sup>31</sup></span>
+        <span class="f">(a − 3)<sup>2</sup> = 2<sup>32</sup> ≡ 0 (mod 2<sup>31</sup>)</span><span class="r">2<sup>32</sup> is a multiple of 2<sup>31</sup></span>
+        <span class="f">a<sup>2</sup> ≡ 6a − 9 (mod 2<sup>31</sup>)</span><span class="r">expand (a − 3)<sup>2</sup></span>
+        <span class="f">x<sub>k+2</sub> ≡ 6x<sub>k+1</sub> − 9x<sub>k</sub> (mod 2<sup>31</sup>)</span><span class="r">since x<sub>k+2</sub> = a<sup>2</sup>x<sub>k</sub> and x<sub>k+1</sub> = ax<sub>k</sub></span>
+        <span class="f key">9u<sub>k</sub> − 6u<sub>k+1</sub> + u<sub>k+2</sub> = K, &nbsp;K an integer</span><span class="r">divide by m, with u<sub>k</sub> = x<sub>k</sub>/m ∈ [0, 1)</span>
+        <span class="f">K ∈ {−5, −4, …, 9}</span><span class="r">the left side lies in (−6, 10)</span>
+      </div>
+      <div class="c1-12 fill self-center">
+        <p>Every triple (u<sub>k</sub>, u<sub>k+1</sub>, u<sub>k+2</sub>) lies on one of the <span class="hl">15 parallel planes</span> <span class="nowrap">9x − 6y + z = K.</span> On 10<sup>6</sup> consecutive triples (seed 12345), K takes exactly these 15 values.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Two figures; captions carry the reading -->
+  <section class="slide">
+    <h2 class="title">Two views of the same 30,000 triples</h2>
+    <div class="body">
+      <div class="fig-pair">
+        <figure class="fig">
+          <img src="../task2/figure/task2_slide_generic_view.png" alt="RANDU triples, default 3D view">
+          <p class="caption"><b>(a) Default view.</b> The points seem to fill the cube evenly.</p>
+        </figure>
+        <figure class="fig">
+          <img src="../task2/figure/task2_slide_planes.png" alt="RANDU triples viewed edge-on to the planes">
+          <p class="caption"><b>(b) Edge-on view.</b> Line of sight inside the planes, perpendicular to <span class="nowrap">(9, −6, 1):</span> the points form 15 planes.</p>
+        </figure>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Figure dominates; the reading sits beside it, set on a light fill -->
+  <section class="slide">
+    <h2 class="title">Projection onto the normal (9, −6, 1)</h2>
+    <div class="body" style="align-content:center">
+      <figure class="fig c1-8">
+        <img src="../task2/figure/task2_slide_projection.png" alt="Projection of RANDU triples onto the plane normal: 15 levels" style="height:360px">
+      </figure>
+      <div class="c9-12 fill self-center">
+        <p>Each triple lands on an integer level <span class="hl nowrap">K = −5, …, 9</span>; nothing falls between levels.</p>
+        <p class="note" style="margin-bottom:14px">The outer levels cut only a corner of the cube: of 10<sup>6</sup> triples, 9,298 lie at <span class="nowrap">K = −5</span> and 111,563 at <span class="nowrap">K = 2.</span></p>
+        <p class="note">Number of planes (ex. 3.3.4-15):<br><span class="nowrap">|9| + |−6| + |1| − 1 = 15.</span></p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Definition first, then the evidence grouped by kind -->
+  <section class="slide">
+    <h2 class="title">Checking our implementation of Algorithm S</h2>
+    <div class="body">
+      <p class="c1-12">Algorithm S (pp. 101–103) computes <span class="hl">ν<sub>t</sub></span>, the length of the shortest nonzero integer vector with x<sub>1</sub> + ax<sub>2</sub> + ⋯ + a<sup>t−1</sup>x<sub>t</sub> ≡ 0 (mod m).</p>
+      <table class="tbl c1-12 wide" style="margin-top:4px">
+        <thead><tr><th style="width:48%">Check</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr class="grp"><td colspan="2">Step by step against the book</td></tr>
+          <tr><td>Exercise 3.3.4-14 (m = 100, a = 41)</td><td>every U, V and q as in the answer</td></tr>
+          <tr><td>Worked example (m = 10<sup>10</sup>, pp. 103–104)</td><td>all 15 transformations and matrices (34) match</td></tr>
+          <tr class="grp"><td colspan="2">Against independent methods</td></tr>
+          <tr><td>Exhaustive search, Table 1 line 21, t = 6</td><td>ν<sub>6</sub><sup>2</sup> = 1438 with steps S7–S10, 1501 without</td></tr>
+          <tr><td>Brute force, 200 random (a, m), m ≤ 1024</td><td><span class="hl">1000 of 1000</span> values of ν<sub>t</sub><sup>2</sup> agree</td></tr>
+          <tr><td>LLL reduction, Table 1 lines</td><td>never shorter; equal in 123 of 125 cases</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Table carries the slide; RANDU row highlighted; the reading, then the caveats on a light fill -->
+  <section class="slide">
+    <h2 class="title">Comparison with Knuth's Table 1 (§3.3.4)</h2>
+    <div class="body">
+      <table class="tbl tight c1-12 wide">
+        <thead>
+          <tr><th>Line</th><th>a</th><th>m</th><th class="r">ν<sub>2</sub><sup>2</sup></th><th class="r">ν<sub>3</sub><sup>2</sup></th><th class="r">ν<sub>4</sub><sup>2</sup></th><th class="r">ν<sub>5</sub><sup>2</sup></th><th class="r">ν<sub>6</sub><sup>2</sup></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>5</td><td>137</td><td>256</td><td class="r">274</td><td class="r">30</td><td class="r">14</td><td class="r">6</td><td class="r">4</td></tr>
+          <tr><td>6</td><td>3141592621</td><td>10<sup>10</sup></td><td class="r">4577114792</td><td class="r">1034718</td><td class="r">62454</td><td class="r">1776</td><td class="r">542</td></tr>
+          <tr class="hi"><td class="lbl">12 (RANDU)</td><td class="lbl">2<sup>16</sup> + 3</td><td class="lbl">2<sup>29</sup></td><td class="r">536936458</td><td class="r v">118</td><td class="r v">116</td><td class="r v">116</td><td class="r v">116</td></tr>
+          <tr><td>15</td><td>69069</td><td>2<sup>32</sup></td><td class="r">4243209856</td><td class="r">2072544</td><td class="r">52804</td><td class="r">6990</td><td class="r">242</td></tr>
+          <tr><td>19</td><td>16807</td><td>2<sup>31</sup> − 1</td><td class="r">282475250</td><td class="r">408197</td><td class="r">21682</td><td class="r">4439</td><td class="r">895</td></tr>
+        </tbody>
+      </table>
+      <div class="c1-12" style="margin-top:12px">
+        <p style="margin:0">Selected lines, computed with our Algorithm S; every value equals the book. Over lines 1–24 and 26, <span class="hl">all 375 values</span> of ν<sub>t</sub><sup>2</sup>, lg ν<sub>t</sub> and μ<sub>t</sub> (t = 2, …, 6) agree.</p>
+      </div>
+      <div class="c1-12 fill" style="margin-top:14px">
+        <p class="note">Lines 25 and 27–29 need other methods (the generalized spectral test; add-with-carry generators) and were not computed. For RANDU the modulus is 2<sup>29</sup>, not 2<sup>31</sup> (ex. 3.3.4-20).</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Results as aligned equations on the left; bits of accuracy as a column table on the right -->
+  <section class="slide">
+    <h2 class="title">Spectral test results for RANDU</h2>
+    <div class="body" style="grid-template-rows:auto 1fr">
+      <div class="c1-8 eqs" style="column-gap:28px">
+        <span class="f key">ν<sub>3</sub> = √118 ≈ 10.86</span><span class="r">shortest vector (9, −6, 1), found from (a, m) alone</span>
+        <span class="f">d<sub>3</sub> = 1/ν<sub>3</sub> ≈ 0.092</span><span class="r">distance between adjacent planes</span>
+        <span class="f">μ<sub>3</sub> = (4/3)πν<sub>3</sub><sup>3</sup>/m = 1.00 × 10<sup>−5</sup></span><span class="r">well below the <span class="acc">0.1</span> acceptance threshold (p. 105)</span>
+      </div>
+      <div class="c9-12" style="grid-row:1 / span 2; padding-left:12px">
+        <h3>Bits of accuracy</h3>
+        <table class="tbl" style="width:100%">
+          <thead><tr><th>t</th><th class="r">lg ν<sub>t</sub></th></tr></thead>
+          <tbody>
+            <tr><td>2</td><td class="r">14.5</td></tr>
+            <tr class="hi"><td>3</td><td class="r v">3.4</td></tr>
+            <tr><td>4</td><td class="r">3.4</td></tr>
+            <tr><td>5</td><td class="r">3.4</td></tr>
+            <tr><td>6</td><td class="r">3.4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="c1-8 fill self-end">
+        <p>Pairs of consecutive values are accurate to 14.5 bits, but triples to only <span class="hl">3.4 bits</span>. These values match Table 1, line 12.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- Side-by-side comparison; the decisive value in blue; takeaway on a light fill -->
+  <section class="slide">
+    <h2 class="title">Statistical tests and the spectral test answer different questions</h2>
+    <div class="body" style="grid-template-rows:auto 1fr">
+      <table class="tbl tight c1-12 wide">
+        <thead><tr><th style="width:20%"></th><th style="width:44%">Statistical tests (Task 3)</th><th>Spectral test (Task 2)</th></tr></thead>
+        <tbody>
+          <tr><td class="lbl">Input</td><td>one seed (10,241 values), then 100 blocks</td><td>(a, m) only; the whole period</td></tr>
+          <tr><td class="lbl">Output</td><td>p-values</td><td>exact ν<sub>t</sub>, no sampling error</td></tr>
+          <tr><td class="lbl">Six general tests</td><td>p = 0.069 to 0.915; 2 to 6 rejections per 100 blocks at α = 0.05</td><td>—</td></tr>
+          <tr><td class="lbl">Targeted check</td><td>triplet test, built from the recurrence: rejects 100 of 100 blocks</td><td><span class="hl">ν<sub>3</sub><sup>2</sup> = 118:</span> fails at t = 3 without prior knowledge</td></tr>
+        </tbody>
+      </table>
+      <div class="c1-12 fill" style="margin-top:14px; align-self:start">
+        <p>The general tests look at one-dimensional and axis-aligned patterns. RANDU's defect lies along the tilted direction (9, −6, 1), which the spectral test finds by itself.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- ===================================================== TASK 3 (reserved) -->
+
+  <section class="slide layout-section">
+    <div class="body">
+      <div class="c1-5">
+        <p class="sec-no">Task 3</p>
+        <h2 class="sec-title">Statistical tests</h2>
+        <div class="sec-meta">
+          <p>Presenter: Yuqin Fu</p>
+          <p class="note">Knuth, TAOCP Vol. 2, §3.3.1 and §3.3.2</p>
+        </div>
+      </div>
+      <div class="c7-12">
+        <p class="sec-list-head">In this part</p>
+        <ol class="sec-list">
+          <li>The null hypothesis and the test battery</li>
+          <li>Validation against the book's examples and tables</li>
+          <li>Which generators pass which tests</li>
+          <li>Two-level testing: 100 p-values per generator</li>
+          <li>Not rejecting H<sub>0</sub> does not prove randomness</li>
+        </ol>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">The null hypothesis and the test battery</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 3. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Validation against the book's examples and tables</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 3. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Which generators pass which tests</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 3. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Two-level testing: 100 <span class="nowrap">p-values</span> per generator</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 3. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Not rejecting H<sub>0</sub> does not prove randomness</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 3. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- ===================================================== TASK 4 (reserved) -->
+
+  <section class="slide layout-section">
+    <div class="body">
+      <div class="c1-5">
+        <p class="sec-no">Task 4</p>
+        <h2 class="sec-title">AI as a generator</h2>
+        <div class="sec-meta">
+          <p>Presenters: Hanna Zhang, Jiayi Hao</p>
+          <p class="note">Can a neural network produce good random numbers?</p>
+        </div>
+      </div>
+      <div class="c7-12">
+        <p class="sec-list-head">In this part</p>
+        <ol class="sec-list">
+          <li>Neural-network generators in the literature</li>
+          <li>A small GAN generator on our test bench</li>
+          <li>Pass rates and speed compared with PCG64 and Philox</li>
+          <li>Why mainstream generators are still designed by hand</li>
+        </ol>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Neural-network generators in the literature</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 4. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">A small GAN generator on our test bench</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 4. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Pass rates and speed compared with PCG64 and Philox</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 4. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <section class="slide layout-reserved">
+    <h2 class="title">Why mainstream generators are still designed by hand</h2>
+    <div class="body"><div class="reserved"><p class="note">Reserved for Task 4. Content to be added.</p></div></div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- ===================================================== CLOSING -->
+
+  <!-- Argument, then the thesis on a light fill; references anchored at the bottom -->
+  <section class="slide">
+    <h2 class="title">Conclusion</h2>
+    <div class="body" style="grid-template-rows:auto auto 1fr">
+      <p class="c1-10">Each generator in this project was judged by a finite set of tests. RANDU has the longest period its form allows and passes six general statistical tests, yet every three consecutive values satisfy <span class="nowrap">9u<sub>k</sub> − 6u<sub>k+1</sub> + u<sub>k+2</sub> = K</span>.</p>
+      <div class="c1-12 fill" style="margin-top:14px">
+        <p class="lead"><strong>A test can refute randomness; it cannot certify it.</strong></p>
+      </div>
+      <div class="refs">
+        <p>Knuth, D. E. (1997). <i>The Art of Computer Programming, Vol. 2: Seminumerical Algorithms</i> (3rd ed.). Addison-Wesley.</p>
+        <p>Marsaglia, G. (1968). Random numbers fall mainly in the planes. <i>PNAS</i>, 61, 25–28.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+</main>
+<script>
+  /* Page numbers: "N / total" */
+  const slides = document.querySelectorAll('.slide');
+  slides.forEach((s, i) => {
+    const pn = s.querySelector('.pn');
+    if (pn) pn.textContent = `${i + 1} / ${slides.length}`;
+  });
+
+  /* No single word alone on the last line: bind the last two words of every text block. */
+  const BLOCKS = 'h1, h2, h3, p, li, td, th, .r';
+  function lastTextNode(el) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.textContent.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+    });
+    let node = null, n;
+    while ((n = walker.nextNode())) node = n;
+    return node;
+  }
+  document.querySelectorAll(BLOCKS).forEach(el => {
+    if (el.querySelector(BLOCKS)) return;
+    const node = lastTextNode(el);
+    if (!node || node.parentElement.closest('.nowrap')) return;
+    const m = node.textContent.match(/^([\s\S]*?)(\S+\s+\S+\s*)$/);
+    if (!m) return;
+    const tail = document.createElement('span');
+    tail.className = 'nowrap';
+    tail.textContent = m[2];
+    node.textContent = m[1];
+    node.after(tail);
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'g' || e.key === 'G') document.body.classList.toggle('show-grid');
+  });
+</script>
+</body>
+</html>

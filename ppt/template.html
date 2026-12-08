@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slide template</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<main class="deck">
+
+  <p class="deck-note">Layout samples for new slides · 960 × 540 px · Arial · titles 30 px, body 20 px, notes 16 px, nothing below 14 px · press G for the 12-column grid. Copy a section into presentation.html and replace its text. Choose the layout from what the slide has to say. Full rules and an AI prompt: AI_style_guide.md.</p>
+
+  <!-- TEXT: a short argument in paragraphs -->
+  <section class="slide">
+    <h2 class="title">Text slide: a short argument</h2>
+    <div class="body">
+      <div class="c1-10">
+        <p><strong>Claim.</strong> One or two sentences that state the point of the slide.</p>
+        <p><strong>Evidence.</strong> The result that supports it, with its source or the table it comes from.</p>
+        <p class="note">A note in muted 16 px text for caveats and references.</p>
+      </div>
+      <div class="c1-12 fill mt">
+        <p>Takeaway on a light fill: the one sentence the audience should keep. Use <span class="hl">blue bold</span> for the key value and <span class="acc">orange</span> at most once per slide.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- DERIVATION: formulas aligned with their justifications -->
+  <section class="slide">
+    <h2 class="title">Derivation slide: formula and justification</h2>
+    <div class="body">
+      <div class="c1-12">
+        <div class="eqs">
+          <span class="f">first line of the derivation</span><span class="r">why it holds</span>
+          <span class="f">second line</span><span class="r">the step used</span>
+          <span class="f key">result (key line in blue)</span><span class="r">what it means</span>
+        </div>
+        <p class="mt">One sentence that states the conclusion in words.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- FIGURE + TEXT -->
+  <section class="slide">
+    <h2 class="title">Figure slide: one figure and a short reading</h2>
+    <div class="body">
+      <figure class="fig c1-8">
+        <img src="../task2/figure/task2_slide_projection.png" alt="describe the figure" style="height:340px">
+      </figure>
+      <div class="c9-12 self-end">
+        <p>What the reader should see.</p>
+        <p class="note">Data, sample size, seed.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- TWO FIGURES -->
+  <section class="slide">
+    <h2 class="title">Two figures side by side</h2>
+    <div class="body">
+      <div class="fig-pair">
+        <figure class="fig">
+          <img src="../task2/figure/task2_slide_generic_view.png" alt="left figure">
+          <p class="caption">(a) Caption for the left figure.</p>
+        </figure>
+        <figure class="fig">
+          <img src="../task2/figure/task2_slide_planes.png" alt="right figure">
+          <p class="caption">(b) Caption for the right figure.</p>
+        </figure>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+  <!-- TABLE: three rules, numbers right-aligned -->
+  <section class="slide">
+    <h2 class="title">Table slide: results</h2>
+    <div class="body">
+      <div class="c1-12">
+        <table class="tbl">
+          <thead><tr><th>Generator</th><th class="r">Statistic</th><th class="r">p-value</th></tr></thead>
+          <tbody>
+            <tr><td>Row one</td><td class="r">0.00</td><td class="r">0.000</td></tr>
+            <tr class="hi"><td class="lbl">Row to stress</td><td class="r v">0.00</td><td class="r v">0.000</td></tr>
+            <tr><td>Row three</td><td class="r">0.00</td><td class="r">0.000</td></tr>
+          </tbody>
+        </table>
+        <p class="mt">One sentence that reads the table.</p>
+      </div>
+    </div>
+    <footer class="footer"><span class="pn"></span></footer>
+  </section>
+
+</main>
+<script>
+  const slides = document.querySelectorAll('.slide');
+  slides.forEach((s, i) => {
+    const pn = s.querySelector('.pn');
+    if (pn) pn.textContent = `${i + 1} / ${slides.length}`;
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'g' || e.key === 'G') document.body.classList.toggle('show-grid');
+  });
+</script>
+</body>
+</html>

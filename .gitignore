@@ -1,0 +1,8 @@
+# Personal working files, the textbook and scratch files: not for upload
+Yiduo/
+CLAUDE.md
+
+# OS, editor and Python clutter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
