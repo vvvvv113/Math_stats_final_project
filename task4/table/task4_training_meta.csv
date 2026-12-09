@@ -1,0 +1,21 @@
+key,value
+iterations_run,30000
+iterations_planned,30000
+chosen_iteration,8000
+chosen_val_l1,0.2519203862188547
+chosen_freq_chi2_p,0.6913930029363347
+healthy_checkpoints,15 of 15
+train_minutes,19.1
+ms_per_iteration,38.208
+torch_numpy_mismatches,0
+words_compared,100000
+batch,2048
+lr,0.02
+p_steps,3
+train_seed,2026
+torch_threads,1
+torch,2.14.1+cpu
+numpy,2.4.6
+cpu,Intel(R) Xeon(R) CPU @ 2.20GHz
+platform,Linux-6.6.159+-x86_64-with-glibc2.39
+colab,True

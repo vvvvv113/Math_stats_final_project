@@ -1,0 +1,43 @@
+generator,test,valid,p<0.05,second_ks_p
+MT19937,Frequency χ²,100,7,0.23542248934892518
+MT19937,KS two-sided,100,10,0.6051101303535913
+MT19937,Gap,100,5,0.4561885769991826
+MT19937,Poker,100,4,0.4995836415815468
+MT19937,Runs corrected,100,4,0.11820342197446544
+MT19937,Birthday spacings,100,8,0.9143194184231049
+MT19937,Triplet planes (confirmatory),100,4,0.6039674258546297
+PCG64,Frequency χ²,100,6,0.2651184116643073
+PCG64,KS two-sided,100,4,0.6160133239635648
+PCG64,Gap,100,6,0.7724092863157497
+PCG64,Poker,100,5,0.6467920343779332
+PCG64,Runs corrected,100,3,0.08131323485089718
+PCG64,Birthday spacings,100,6,0.21888865482237851
+PCG64,Triplet planes (confirmatory),100,2,0.38084521216256506
+Philox,Frequency χ²,100,7,0.7742869562411654
+Philox,KS two-sided,100,3,0.6774462849765477
+Philox,Gap,100,6,0.31994018132616325
+Philox,Poker,100,6,0.987700743813499
+Philox,Runs corrected,100,5,0.7620538139970762
+Philox,Birthday spacings,100,1,0.6848562367816432
+Philox,Triplet planes (confirmatory),100,5,0.4261403278537636
+GAN (trained),Frequency χ²,100,4,2.9123174060542293e-10
+GAN (trained),KS two-sided,100,4,9.808955811599024e-11
+GAN (trained),Gap,100,100,2.767793053473475e-87
+GAN (trained),Poker,100,100,2.767793053473475e-87
+GAN (trained),Runs corrected,100,100,2.7677930534736323e-87
+GAN (trained),Birthday spacings,100,100,2.767793053473475e-87
+GAN (trained),Triplet planes (confirmatory),100,0,0.00024830965880680446
+GAN (untrained),Frequency χ²,100,4,1.3557000785126715e-09
+GAN (untrained),KS two-sided,100,10,0.30547458800419025
+GAN (untrained),Gap,100,100,2.767793053473475e-87
+GAN (untrained),Poker,100,100,2.767793053473475e-87
+GAN (untrained),Runs corrected,100,100,2.7685685938082402e-87
+GAN (untrained),Birthday spacings,100,100,2.767793053473475e-87
+GAN (untrained),Triplet planes (confirmatory),100,1,3.08610475425657e-07
+Random net (same scale),Frequency χ²,100,100,2.783498450359624e-87
+Random net (same scale),KS two-sided,100,100,3.5372389765518557e-87
+Random net (same scale),Gap,100,100,2.767793053473475e-87
+Random net (same scale),Poker,100,100,2.767793053473475e-87
+Random net (same scale),Runs corrected,100,100,2.767793053836516e-87
+Random net (same scale),Birthday spacings,100,100,2.767793053473475e-87
+Random net (same scale),Triplet planes (confirmatory),100,1,1.958925148913864e-09
