@@ -14,4 +14,8 @@ The default run uses the saved generator, recomputes statistical tests and analy
 - [Prediction scores](table/task4_predictor_summary.csv) describe variation across ten predictor test seeds. The RANDU recurrence reached 100%. Both MLPs stayed near chance, illustrating a limitation of these learned tests.
 - We dropped the planned direct comparison with the GAN adversary. It minimizes absolute error within one counter. The new predictors classify the next high bit across the output stream. The small MLP shares that classification task with the large MLP.
 
-Steps 1–3 are complete. Speed measurements and the historical discussion remain open.
+## Step 4 · CPU speed
+
+[Seven timings per configuration](table/task4_speed.csv) · [Slide figure](figure/task4_slide_speed.pdf)
+
+On Apple M2, generating one million uint32 values with default thread settings took 3.73 ms for PCG64 and 2.47 s for the trained network (median of seven calls). T9 documents the protocol and implementation limits. The historical discussion remains open.
