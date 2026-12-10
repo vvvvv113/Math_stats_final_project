@@ -1,7 +1,7 @@
-generator,tests,valid,rejections,rate,ci_low,ci_high,fisher_p_vs_PCG64,flag_vs_PCG64,flagged_tests
-MT19937,six general tests,6000,293,0.04883333333333333,0.04351721979718982,0.05459336161403276,0.3391511464568858,False,
-PCG64,six general tests,6000,317,0.052833333333333336,0.04730826663983896,0.058798064927273325,1.0,False,
-Philox,six general tests,6000,305,0.050833333333333335,0.045411548347574014,0.0566969027100172,0.6506124057665796,False,
-GAN (trained),six general tests,6000,4989,0.8315,0.8217849160004298,0.8408916242173861,0.0,True,Frequency χ²; KS two-sided; Gap; Poker; Runs corrected; Birthday spacings; Triplet planes (confirmatory)
-GAN (untrained),six general tests,6000,4470,0.745,0.7337706108906936,0.7559907173681945,0.0,True,Frequency χ²; KS two-sided; Gap; Poker; Runs corrected; Birthday spacings; Triplet planes (confirmatory)
-Random net (same scale),six general tests,6000,5780,0.9633333333333334,0.9582637779970719,0.9679456993361659,0.0,True,Frequency χ²; KS two-sided; Gap; Poker; Runs corrected; Birthday spacings; Triplet planes (confirmatory)
+generator,tests,valid,rejections,rate,ci_low,ci_high,fisher_p_vs_PCG64,flag_vs_PCG64,flagged_tests,flagged_confirmatory
+MT19937,six general tests,6000,293,0.04883333333333333,0.04351721979698747,0.05459336161403624,0.3391511464568858,False,,
+PCG64,six general tests,6000,317,0.052833333333333336,0.04730826663983932,0.05879806492726915,1.0,False,,
+Philox,six general tests,6000,305,0.050833333333333335,0.04541154834774378,0.05669690271005268,0.6506124057665796,False,,
+GAN (trained),six general tests,6000,4989,0.8315,0.8217849160004312,0.8408916242173863,0.0,True,Frequency χ²; KS two-sided; Gap; Poker; Runs corrected; Birthday spacings,Triplet planes (confirmatory)
+GAN (untrained),six general tests,6000,4470,0.745,0.7337706108906936,0.755990717368195,0.0,True,Frequency χ²; KS two-sided; Gap; Poker; Runs corrected; Birthday spacings,Triplet planes (confirmatory)
+Random net (same scale),six general tests,6000,5780,0.9633333333333334,0.9582637779971059,0.9679456993361659,0.0,True,Frequency χ²; KS two-sided; Gap; Poker; Runs corrected; Birthday spacings,Triplet planes (confirmatory)
