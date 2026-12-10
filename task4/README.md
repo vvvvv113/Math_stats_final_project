@@ -18,4 +18,10 @@ The default run uses the saved generator, recomputes statistical tests and analy
 
 [Seven timings per configuration](table/task4_speed.csv) · [Slide figure](figure/task4_slide_speed.pdf)
 
-On Apple M2, generating one million uint32 values with default thread settings took 3.73 ms for PCG64 and 2.47 s for the trained network (median of seven calls). T9 documents the protocol and implementation limits. The historical discussion remains open.
+On Apple M2, generating one million uint32 values with default thread settings took 3.73 ms for PCG64 and 2.47 s for the trained network (median of seven calls). T9 documents the protocol and implementation limits.
+
+## Step 5 · History and machine learning
+
+[Timeline with sources](table/task4_timeline.csv) · [Discussion and bibliography in T10](task4_neural_prng.ipynb)
+
+Parallel simulation motivated Random123. Later training systems adapted how they allocate and reproduce streams. T10 examines JAX partitioning, PyTorch CUDA graph replay and FlashAttention dropout alongside our neural prediction results. The original plan records preliminary hypotheses. Use T10 for the final interpretation.
