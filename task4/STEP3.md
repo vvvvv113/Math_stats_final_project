@@ -1,5 +1,7 @@
 # Counter structure and next-bit prediction
 
+The default notebook run reads saved predictor scores. Only optional training needs PyTorch. We dropped the planned direct comparison with the training adversary because its within-counter absolute error and next-bit classification accuracy measure different tasks. Both MLP widths use the same next-bit target.
+
 Open [the notebook](task4_neural_prng.ipynb) from task4. Install NumPy, SciPy and Matplotlib. Only the final prediction training cell needs PyTorch. Keep TRAIN at its default to reuse the saved generator. Run T7 and T8 after the earlier definitions. On Colab, upload the model directory if the automatic download fails.
 
 ## Results

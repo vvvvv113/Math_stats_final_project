@@ -2,6 +2,8 @@
 
 Task 4 负责人：Hanna Zhang、Jiayi Hao。所有代码和输出只放在 `task4/` 里，不改其他 task 的文件。
 
+> **Implementation update.** The hypotheses below preserve the original plan. See [actual results and protocol changes](README.md). We dropped the direct adversary comparison because the targets and losses differ. Neither MLP recovered RANDU's recurrence in this experiment. The analytical rule succeeded. We expanded evaluation to ten held-out seeds.
+
 本文件把原计划的 5 个步骤细化成可以直接执行的清单，并说明 Task 4 怎么和 Task 1–3 接上。
 
 ---
